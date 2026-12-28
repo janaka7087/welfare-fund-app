@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Welfare Fund</title>
+  <meta name="description" content="Member contributions, balances and payment approvals for the welfare fund.">
+  <meta name="theme-color" content="#0f766e">
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#/">
+      <span class="brand-mark" aria-hidden="true"></span>
+      <span class="brand-text" id="fundName">Welfare Fund</span>
+    </a>
+    <nav class="topnav" id="topnav" aria-label="Main"></nav>
+    <div class="topbar-end" id="topbarEnd"></div>
+  </header>
+
+  <main id="view" tabindex="-1">
+    <div class="skeleton" aria-live="polite">Loading…</div>
+  </main>
+
+  <footer class="foot">
+    <span id="footBank"></span>
+  </footer>
+
+  <nav class="tabbar" id="tabbar" aria-label="Main"></nav>
+
+  <div class="toast-stack" id="toasts" aria-live="assertive" aria-atomic="true"></div>
+
+  <script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+{
+  "name": "Welfare Fund",
+  "short_name": "Fund",
+  "description": "Member contributions, balances and payment approvals for the welfare fund.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#f6f7f6",
+  "theme_color": "#0f766e",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "My profile", "url": "./index.html#/me" },
+    { "name": "Approvals", "url": "./index.html#/admin/queue" }
+  ]
+}
